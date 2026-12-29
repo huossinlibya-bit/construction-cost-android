@@ -1,0 +1,117 @@
+{
+  "lastUpdated": "2026-12-29",
+  "source": "مؤشر السوق الليبي لمواد البناء",
+  "currency": "LYD",
+  "regions": {
+    "LIBYA_AVG": {
+      "name": "متوسط السوق الليبي",
+      "prices": {
+        "steelPricePerTon": 6050.0,
+        "cementPricePerBag": 41.0,
+        "sandPricePerCubicMeter": 85.0,
+        "gravelPricePerCubicMeter": 115.0,
+        "blockPricePerThousand": 2600.0,
+        "skeletonLaborPerSqm": 280.0,
+        "excavationPerCubicMeter": 35.0,
+        "waterproofingPerSqm": 55.0
+      },
+      "finishingRates": {
+        "plasteringPerSqm": 85.0,
+        "plumbingPerSqm": 115.0,
+        "electricalPerSqm": 105.0,
+        "flooringPerSqm": 165.0,
+        "paintingPerSqm": 90.0,
+        "carpentryAndAluminumPerSqm": 145.0,
+        "roofInsulationPerSqm": 55.0
+      }
+    },
+    "TRIPOLI": {
+      "name": "طرابلس والمنطقة الغربية",
+      "prices": {
+        "steelPricePerTon": 6150.0,
+        "cementPricePerBag": 41.0,
+        "sandPricePerCubicMeter": 90.0,
+        "gravelPricePerCubicMeter": 120.0,
+        "blockPricePerThousand": 2650.0,
+        "skeletonLaborPerSqm": 295.0,
+        "excavationPerCubicMeter": 38.0,
+        "waterproofingPerSqm": 58.0
+      },
+      "finishingRates": {
+        "plasteringPerSqm": 90.0,
+        "plumbingPerSqm": 120.0,
+        "electricalPerSqm": 110.0,
+        "flooringPerSqm": 175.0,
+        "paintingPerSqm": 95.0,
+        "carpentryAndAluminumPerSqm": 155.0,
+        "roofInsulationPerSqm": 58.0
+      }
+    },
+    "MISRATA": {
+      "name": "مصراتة والوسطى",
+      "prices": {
+        "steelPricePerTon": 5950.0,
+        "cementPricePerBag": 40.0,
+        "sandPricePerCubicMeter": 80.0,
+        "gravelPricePerCubicMeter": 110.0,
+        "blockPricePerThousand": 2500.0,
+        "skeletonLaborPerSqm": 270.0,
+        "excavationPerCubicMeter": 32.0,
+        "waterproofingPerSqm": 52.0
+      },
+      "finishingRates": {
+        "plasteringPerSqm": 82.0,
+        "plumbingPerSqm": 110.0,
+        "electricalPerSqm": 100.0,
+        "flooringPerSqm": 160.0,
+        "paintingPerSqm": 88.0,
+        "carpentryAndAluminumPerSqm": 140.0,
+        "roofInsulationPerSqm": 52.0
+      }
+    },
+    "BENGHAZI": {
+      "name": "بنغازي والمنطقة الشرقية",
+      "prices": {
+        "steelPricePerTon": 6100.0,
+        "cementPricePerBag": 42.0,
+        "sandPricePerCubicMeter": 85.0,
+        "gravelPricePerCubicMeter": 115.0,
+        "blockPricePerThousand": 2600.0,
+        "skeletonLaborPerSqm": 285.0,
+        "excavationPerCubicMeter": 35.0,
+        "waterproofingPerSqm": 55.0
+      },
+      "finishingRates": {
+        "plasteringPerSqm": 85.0,
+        "plumbingPerSqm": 115.0,
+        "electricalPerSqm": 105.0,
+        "flooringPerSqm": 165.0,
+        "paintingPerSqm": 90.0,
+        "carpentryAndAluminumPerSqm": 145.0,
+        "roofInsulationPerSqm": 55.0
+      }
+    },
+    "SABHA": {
+      "name": "سبها والمنطقة الجنوبية",
+      "prices": {
+        "steelPricePerTon": 6400.0,
+        "cementPricePerBag": 46.0,
+        "sandPricePerCubicMeter": 75.0,
+        "gravelPricePerCubicMeter": 130.0,
+        "blockPricePerThousand": 2800.0,
+        "skeletonLaborPerSqm": 275.0,
+        "excavationPerCubicMeter": 32.0,
+        "waterproofingPerSqm": 60.0
+      },
+      "finishingRates": {
+        "plasteringPerSqm": 85.0,
+        "plumbingPerSqm": 120.0,
+        "electricalPerSqm": 110.0,
+        "flooringPerSqm": 175.0,
+        "paintingPerSqm": 95.0,
+        "carpentryAndAluminumPerSqm": 150.0,
+        "roofInsulationPerSqm": 60.0
+      }
+    }
+  }
+}
